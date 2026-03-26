@@ -27,7 +27,8 @@ This project demonstrates the design and implementation of a secure and scalable
 
 ## Architecture Diagram
 
-_Add your architecture diagram image here after uploading it to the repo._
+<img width="615" height="395" alt="image" src="https://github.com/user-attachments/assets/f1b64cfa-562c-4359-869c-5f170ddc3819" />
+
 
 ## Implementation Summary
 
